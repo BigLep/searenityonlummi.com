@@ -36,6 +36,13 @@ Then propose a page outline and get his OK before building.
 
 Once the first real page exists and Dave is working on how the site looks, offer once to install Anthropic's official [frontend-design plugin](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design), which helps produce distinctive pages instead of generic-looking ones. Explain what it does in a sentence, and only install it if he agrees (`/plugin install frontend-design@claude-plugins-official`, or the Desktop app's plugin settings). Then use it for design work. Other agents skip this section.
 
+## Names on the site
+
+Dave wants these written in full everywhere on the site, including captions and `alt` text:
+
+- "West Shore Drive", never "W Shore Dr", "W Shore" or "West Shore Dr".
+- "Industrial Fabrication Company", never "Industrial Fabrication Co" or "Co.".
+
 ## How the site is built
 
 - Start with plain HTML and CSS in [site/](site/), with a shared stylesheet (`site/style.css`). Keep it readable by any future helper.
